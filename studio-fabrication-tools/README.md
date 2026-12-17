@@ -1,6 +1,6 @@
 # Studio Fabrication Tools
 
-Five local, file-based tools and Codex skills for architectural-model preparation. No account, network connection or API key is needed at runtime. Full project files are deliberately not included.
+Six local, file-based tools and Codex skills for architectural-model preparation. No account, network connection or API key is needed at runtime. Full project files are deliberately not included.
 
 | Skill | What it does | Output |
 |---|---|---|
@@ -10,6 +10,8 @@ Five local, file-based tools and Codex skills for architectural-model preparatio
 
 | [Panel PDF Preflight](skills/panel-pdf-preflight/SKILL.md) | Compare effective page dimensions, orientation, page count, file size and visual ink near sheet edges to the submission brief. | Read-only JSON review flags |
 | [STL Mesh Preflight](skills/stl-mesh-preflight/SKILL.md) | Check seams, shell connectivity, inconsistent normals, height and down-facing candidates before slicing. | Read-only JSON with sample face locations |
+
+| [Reference to Print](skills/reference-to-print/SKILL.md) | Translate a visual shape into a usable object and carry it through measurements, parametric CAD, assembly checks and export. | Editable CAD, STL and a generic 3MF layout |
 
 ## Quick start
 
@@ -27,7 +29,7 @@ For Blender:
 ```sh
 blender -b original.blend -t 2 --python-exit-code 2 -P skills/model-scale/scripts/blender_scale.py -- scaled.blend 1:300
 ```
-See each skill for Rhino's Python editor and SketchUp's Ruby-console instructions. Native Rhino and SketchUp host behavior has not been tested. Work on a separate copy. For Codex, put the five folders in your project's skill directory (for example `.agents/skills/`), retaining each folder’s `scripts/` and `SKILL.md`.
+See each skill for Rhino's Python editor and SketchUp's Ruby-console instructions. Native Rhino and SketchUp host behavior has not been tested. Work on a separate copy. For Codex, put the six folders in your project's skill directory (for example `.agents/skills/`), retaining each folder’s `scripts/` and `SKILL.md`.
 
 The DXF tool leaves source files untouched. Use a project clearance/core reference; core guides are closed, unrotated rectangles, not arbitrary wall outlines. It doesn't explode blocks or verify curved hatch loops; read the coverage notes and inspect flagged cases. If found, conditions such as unsupported hatch boundaries or unplaced parts give exit status 1 (errors in invocation give status 2).
 
@@ -39,3 +41,12 @@ For a real architectural panel, substitute its actual filename and instructions:
 python skills/panel-pdf-preflight/scripts/preflight.py submission.pdf --paper A1 --orientation landscape --pages 1 --safe-mm 5 --max-mb 20
 ```
 Visible ink inside the safe margin invites review; for intentional full bleed use `--safe-mm 0`. The STL checker reports candidate problem faces, not a verdict on printability. Use exit status 1 as a review flag and inspect the output in Bambu Studio or your slicer before starting the job.
+
+
+[The reference-to-print demo](skills/reference-to-print/references/demo.md) builds a
+folded-wing phone cradle with OpenSCAD and checks the output with the mesh and
+plate tools above. For a static, small-scale example (not a load-rated design):
+
+```sh
+python skills/reference-to-print/scripts/build_demo.py --out generated-demo --printer a1
+```

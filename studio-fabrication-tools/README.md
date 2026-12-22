@@ -1,6 +1,6 @@
 # Studio Fabrication Tools
 
-Six local, file-based tools and Codex skills for architectural-model preparation. No account, network connection or API key is needed at runtime. Full project files are deliberately not included.
+Seven local, file-based tools and Codex skills for architectural-model preparation. No account, network connection or API key is needed at runtime. Full project files are deliberately not included.
 
 | Skill | What it does | Output |
 |---|---|---|
@@ -13,9 +13,11 @@ Six local, file-based tools and Codex skills for architectural-model preparation
 
 | [Reference to Print](skills/reference-to-print/SKILL.md) | Translate a visual shape into a usable object and carry it through measurements, parametric CAD, assembly checks and export. | Editable CAD, STL and a generic 3MF layout |
 
+| [FDM Print Optimizer](skills/fdm-print-optimizer/SKILL.md) | Closed-mesh and orientation screening, padded silhouette plate packing, mixed H2S/A1 allocation, Bambu Studio CLI slicing and metadata auditing. | Generic 3MF candidates, plate manifest, independently audited slicer metrics |
+
 ## Quick start
 
-Python 3.10+; install the PDF and DXF dependencies in a virtual environment with `python -m pip install -r requirements.txt`. Both STL CLIs use only the standard library. Run from the repository root:
+Python 3.10+; install the PDF and DXF dependencies in a virtual environment with `python -m pip install -r requirements.txt`. The original STL plate-pack and mesh-preflight CLIs use only the standard library; the FDM optimizer has optional NumPy, SciPy and Pillow dependencies. Run from the repository root:
 
 ```sh
 python tests/samples.py generated-examples
@@ -29,7 +31,7 @@ For Blender:
 ```sh
 blender -b original.blend -t 2 --python-exit-code 2 -P skills/model-scale/scripts/blender_scale.py -- scaled.blend 1:300
 ```
-See each skill for Rhino's Python editor and SketchUp's Ruby-console instructions. Native Rhino and SketchUp host behavior has not been tested. Work on a separate copy. For Codex, put the six folders in your project's skill directory (for example `.agents/skills/`), retaining each folder’s `scripts/` and `SKILL.md`.
+See each skill for Rhino's Python editor and SketchUp's Ruby-console instructions. Native Rhino and SketchUp host behavior has not been tested. Work on a separate copy. For Codex, put the seven folders in your project's skill directory (for example `.agents/skills/`), retaining each folder’s `scripts/` and `SKILL.md`.
 
 The DXF tool leaves source files untouched. Use a project clearance/core reference; core guides are closed, unrotated rectangles, not arbitrary wall outlines. It doesn't explode blocks or verify curved hatch loops; read the coverage notes and inspect flagged cases. If found, conditions such as unsupported hatch boundaries or unplaced parts give exit status 1 (errors in invocation give status 2).
 
@@ -50,3 +52,14 @@ plate tools above. For a static, small-scale example (not a load-rated design):
 ```sh
 python skills/reference-to-print/scripts/build_demo.py --out generated-demo --printer a1
 ```
+
+## FDM print optimization
+
+```sh
+python -m pip install -r skills/fdm-print-optimizer/requirements.txt
+python skills/fdm-print-optimizer/scripts/test_optimizer.py
+python skills/fdm-print-optimizer/scripts/audit_3mf.py --self-test
+python skills/fdm-print-optimizer/scripts/optimize_stl.py manifest.json --beds h2s,h2s,h2s,a1 --out generated-print
+```
+
+The [FDM optimizer skill](skills/fdm-print-optimizer/SKILL.md) includes [manifest and CLI examples](skills/fdm-print-optimizer/references/slicing.md), [support and material settings](skills/fdm-print-optimizer/references/settings.md), and [engineering verification guidance](skills/fdm-print-optimizer/references/engineering.md). Use Bambu Studio and full verified presets for actual slicing; this tool never sends a print to hardware. Geometric packing success or sliced metadata does not certify strength, fit, support removal or safe operation. Review preview and assembled parts before release.

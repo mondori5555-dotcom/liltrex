@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDM Print Optimizer"
+  short_description: "3D 프린팅 경량화, 판 배치, 서포트 최적화와 검증 자동화"
+  default_prompt: "STL/3MF의 방향, 서포트, 판 배치, 필라멘트와 강도를 검토해 출력용 프로젝트를 만들어줘."

@@ -1,0 +1,17 @@
+{
+  "status": "independent synthetic CAD suite passed",
+  "floor_area_m2": 200,
+  "covered_m2": 136,
+  "documented_entries": 4,
+  "overlap_detected": true,
+  "equivalent_dxf_unchanged": 7,
+  "revised_jamb_mm": 100,
+  "unit_cut_mm": 1600,
+  "city_heights_m": [
+    4,
+    12
+  ],
+  "readback_dxf_count": 3,
+  "missing_height_rejected": true,
+  "physical_or_native_ui_validation": false
+}

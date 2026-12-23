@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164.363mm" height="132.563mm" viewBox="0 0 164.362546 132.562578"><title>Floor L02-DEMO</title><rect width="100%" height="100%" fill="white"/>
+<g id="FURNITURE" fill="none" stroke="#777777" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round">
+<line x1="91.355096" y1="72.483392" x2="113.188964" y2="81.309977" data-source="bed"/>
+<line x1="136.132022" y1="62.392652" x2="114.298153" y2="53.566068" data-source="bed"/>
+<line x1="114.298153" y1="53.566068" x2="91.355096" y2="72.483392" data-source="bed"/>
+<line x1="91.355096" y1="72.483392" x2="91.355096" y2="78.836249" data-source="bed"/>
+<line x1="59.574716" y1="44.766294" x2="63.443887" y2="46.330450" data-source="table"/>
+<line x1="71.041145" y1="49.401726" x2="75.957757" y2="51.389321" data-source="table"/>
+<line x1="75.957757" y1="51.389321" x2="83.987827" y2="44.768257" data-source="table"/>
+<line x1="83.987827" y1="44.768257" x2="67.604787" y2="38.145231" data-source="table"/>
+<line x1="67.604787" y1="38.145231" x2="59.574716" y2="44.766294" data-source="table"/>
+<line x1="75.957757" y1="63.146928" x2="75.957757" y2="51.389321" data-source="table"/>
+<line x1="59.574716" y1="44.766294" x2="59.574716" y2="49.520711" data-source="table"/>
+<line x1="83.987827" y1="56.525865" x2="83.987827" y2="44.768257" data-source="table"/>
+<line x1="70.052042" y1="70.224253" x2="70.052042" y2="67.052618" data-source="cabinet"/>
+<line x1="54.488154" y1="60.760743" x2="54.488154" y2="63.932378" data-source="cabinet"/>
+<line x1="75.787807" y1="72.542999" x2="75.787807" y2="62.323287" data-source="cabinet"/>
+</g>
+<g id="OPENING" fill="none" stroke="#555555" stroke-width="0.23" stroke-linejoin="round" stroke-linecap="round">
+<line x1="97.793174" y1="36.485300" x2="96.072445" y2="37.904100" data-source="north"/>
+</g>
+<g id="SLAB" fill="none" stroke="#333333" stroke-width="0.26" stroke-linejoin="round" stroke-linecap="round">
+<line x1="8.000000" y1="75.830965" x2="108.755701" y2="116.562578" data-source="slab"/>
+<line x1="108.755701" y1="116.562578" x2="156.362546" y2="77.309131" data-source="slab"/>
+<line x1="8.000000" y1="73.381464" x2="108.755701" y2="114.113077" data-source="slab"/>
+<line x1="108.755701" y1="114.113077" x2="156.362546" y2="74.859629" data-source="slab"/>
+<line x1="108.755701" y1="116.562578" x2="108.755701" y2="114.113077" data-source="slab"/>
+<line x1="8.000000" y1="73.381464" x2="8.000000" y2="75.830965" data-source="slab"/>
+<line x1="156.362546" y1="77.309131" x2="156.362546" y2="74.859629" data-source="slab"/>
+</g>
+<g id="WALL" fill="none" stroke="#222222" stroke-width="0.26" stroke-linejoin="round" stroke-linecap="round">
+<line x1="8.000000" y1="73.381464" x2="19.058553" y2="77.852007" data-source="south"/>
+<line x1="19.058553" y1="77.852007" x2="19.058553" y2="51.723991" data-source="south"/>
+<line x1="8.000000" y1="47.253448" x2="8.000000" y2="73.381464" data-source="south"/>
+<line x1="20.779282" y1="76.433207" x2="20.779282" y2="50.305191" data-source="south"/>
+<line x1="33.803289" y1="83.812731" x2="108.755701" y2="114.113077" data-source="south"/>
+<line x1="108.755701" y1="114.113077" x2="108.755701" y2="87.985061" data-source="south"/>
+<line x1="33.803289" y1="57.684714" x2="33.803289" y2="83.812731" data-source="south"/>
+<line x1="110.476431" y1="112.694278" x2="110.476431" y2="86.566261" data-source="south"/>
+<line x1="108.755701" y1="114.113077" x2="110.476431" y2="112.694278" data-source="south"/>
+<line x1="110.476431" y1="112.694278" x2="154.641816" y2="76.278428" data-source="east"/>
+<line x1="154.641816" y1="76.278428" x2="154.641816" y2="50.150412" data-source="east"/>
+<line x1="156.362546" y1="60.162620" x2="156.362546" y2="74.859629" data-source="north"/>
+<line x1="154.641816" y1="61.581419" x2="154.641816" y2="76.278428" data-source="north"/>
+<line x1="156.362546" y1="74.859629" x2="154.641816" y2="76.278428" data-source="north"/>
+<line x1="156.362546" y1="48.731613" x2="156.362546" y2="60.162620" data-source="north"/>
+<line x1="138.668351" y1="55.123969" x2="138.668351" y2="43.692961" data-source="north"/>
+<line x1="154.641816" y1="50.150412" x2="154.641816" y2="61.581419" data-source="north"/>
+<line x1="97.793174" y1="36.485300" x2="138.668351" y2="53.009545" data-source="north"/>
+<line x1="96.072445" y1="37.904100" x2="138.668351" y2="55.123969" data-source="north"/>
+<line x1="97.793174" y1="25.054293" x2="97.793174" y2="36.485300" data-source="north"/>
+<line x1="96.072445" y1="26.473093" x2="96.072445" y2="37.904100" data-source="north"/>
+<line x1="51.539546" y1="62.740370" x2="51.539546" y2="58.159120" data-source="partition"/>
+<line x1="71.041145" y1="60.404396" x2="71.041145" y2="42.079394" data-source="partition"/>
+<line x1="60.716769" y1="50.592190" x2="60.716769" y2="56.230652" data-source="partition"/>
+<line x1="59.078465" y1="49.929887" x2="59.078465" y2="56.975876" data-source="partition"/>
+</g>
+<g id="CUT" fill="none" stroke="#111111" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+<line x1="54.488154" y1="60.760743" x2="70.052042" y2="67.052618" data-source="cabinet"/>
+<line x1="70.052042" y1="67.052618" x2="75.787807" y2="62.323287" data-source="cabinet"/>
+<line x1="75.787807" y1="62.323287" x2="60.223918" y2="56.031412" data-source="cabinet"/>
+<line x1="60.223918" y1="56.031412" x2="54.488154" y2="60.760743" data-source="cabinet"/>
+<line x1="8.000000" y1="47.253448" x2="19.058553" y2="51.723991" data-source="cut-walls"/>
+<line x1="19.058553" y1="51.723991" x2="20.779282" y2="50.305191" data-source="cut-walls"/>
+<line x1="20.779282" y1="50.305191" x2="12.178185" y2="46.828102" data-source="cut-walls"/>
+<line x1="9.720729" y1="45.834648" x2="8.000000" y2="47.253448" data-source="cut-walls"/>
+<line x1="33.803289" y1="57.684714" x2="108.755701" y2="87.985061" data-source="cut-walls"/>
+<line x1="108.755701" y1="87.985061" x2="110.476431" y2="86.566261" data-source="cut-walls"/>
+<line x1="108.018975" y1="85.572807" x2="47.811299" y2="61.233185" data-source="cut-walls"/>
+<line x1="46.172995" y1="60.570882" x2="35.524019" y2="56.265915" data-source="cut-walls"/>
+<line x1="35.524019" y1="56.265915" x2="33.803289" y2="57.684714" data-source="cut-walls"/>
+<line x1="110.476431" y1="86.566261" x2="154.641816" y2="50.150412" data-source="cut-walls"/>
+<line x1="152.184360" y1="49.156958" x2="108.018975" y2="85.572807" data-source="cut-walls"/>
+<line x1="156.362546" y1="48.731613" x2="140.389081" y2="42.274162" data-source="cut-walls"/>
+<line x1="140.389081" y1="42.274162" x2="138.668351" y2="43.692961" data-source="cut-walls"/>
+<line x1="138.668351" y1="43.692961" x2="152.184360" y2="49.156958" data-source="cut-walls"/>
+<line x1="154.641816" y1="50.150412" x2="156.362546" y2="48.731613" data-source="cut-walls"/>
+<line x1="97.793174" y1="25.054293" x2="55.606844" y2="8.000000" data-source="cut-walls"/>
+<line x1="55.606844" y1="8.000000" x2="53.886115" y2="9.418799" data-source="cut-walls"/>
+<line x1="56.343571" y1="10.412253" x2="96.072445" y2="26.473093" data-source="cut-walls"/>
+<line x1="96.072445" y1="26.473093" x2="97.793174" y2="25.054293" data-source="cut-walls"/>
+<line x1="53.886115" y1="9.418799" x2="9.720729" y2="45.834648" data-source="cut-walls"/>
+<line x1="12.178185" y1="46.828102" x2="56.343571" y2="10.412253" data-source="cut-walls"/>
+<line x1="47.811299" y1="61.233185" x2="51.539546" y2="58.159120" data-source="cut-walls"/>
+<line x1="51.539546" y1="58.159120" x2="49.901242" y2="57.496817" data-source="cut-walls"/>
+<line x1="49.901242" y1="57.496817" x2="46.172995" y2="60.570882" data-source="cut-walls"/>
+<line x1="60.716769" y1="50.592190" x2="71.041145" y2="42.079394" data-source="cut-walls"/>
+<line x1="71.041145" y1="42.079394" x2="69.402841" y2="41.417092" data-source="cut-walls"/>
+<line x1="69.402841" y1="41.417092" x2="59.078465" y2="49.929887" data-source="cut-walls"/>
+<line x1="59.078465" y1="49.929887" x2="60.716769" y2="50.592190" data-source="cut-walls"/>
+</g>
+<text x="8.0" y="129.5626" font-size="2.4">Floor L02-DEMO | orthographic 1:50</text></svg>

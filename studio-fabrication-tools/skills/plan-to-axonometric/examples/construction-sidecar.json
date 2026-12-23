@@ -1,0 +1,187 @@
+{
+  "source": "Synthetic 6 \u00d7 4 m teaching plan; no surveyed project",
+  "units": "mm",
+  "floor_id": "L02-DEMO",
+  "floor_elevation_mm": 3200,
+  "scale_denominator": 50,
+  "cut_height_mm": 1600,
+  "view": {
+    "azimuth_deg": 35,
+    "elevation_deg": 35.264
+  },
+  "slabs": [],
+  "walls": [
+    {
+      "id": "south",
+      "start_mm": [
+        -75,
+        0
+      ],
+      "end_mm": [
+        6075,
+        0
+      ],
+      "thickness_mm": 150,
+      "base_mm": 0,
+      "top_mm": 2800,
+      "openings": []
+    },
+    {
+      "id": "east",
+      "start_mm": [
+        6000,
+        75
+      ],
+      "end_mm": [
+        6000,
+        3925
+      ],
+      "thickness_mm": 150,
+      "base_mm": 0,
+      "top_mm": 2800,
+      "openings": []
+    },
+    {
+      "id": "north",
+      "start_mm": [
+        6075,
+        4000
+      ],
+      "end_mm": [
+        -75,
+        4000
+      ],
+      "thickness_mm": 150,
+      "base_mm": 0,
+      "top_mm": 2800,
+      "openings": [
+        {
+          "id": "window",
+          "kind": "window",
+          "start_mm": 975,
+          "end_mm": 3575,
+          "sill_mm": 900,
+          "head_mm": 2200
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "start_mm": [
+        0,
+        3925
+      ],
+      "end_mm": [
+        0,
+        75
+      ],
+      "thickness_mm": 150,
+      "base_mm": 0,
+      "top_mm": 2800,
+      "openings": []
+    },
+    {
+      "id": "partition",
+      "start_mm": [
+        2200,
+        75
+      ],
+      "end_mm": [
+        2200,
+        2100
+      ],
+      "thickness_mm": 100,
+      "base_mm": 0,
+      "top_mm": 2700,
+      "openings": []
+    }
+  ],
+  "furniture": [
+    {
+      "id": "bed",
+      "footprint_mm": [
+        [
+          3700,
+          1800
+        ],
+        [
+          5200,
+          1800
+        ],
+        [
+          5200,
+          3800
+        ],
+        [
+          3700,
+          3800
+        ]
+      ],
+      "base_mm": 0,
+      "height_mm": 500
+    },
+    {
+      "id": "table",
+      "footprint_mm": [
+        [
+          1200,
+          2600
+        ],
+        [
+          2200,
+          2600
+        ],
+        [
+          2200,
+          3300
+        ],
+        [
+          1200,
+          3300
+        ]
+      ],
+      "base_mm": 0,
+      "height_mm": 720
+    },
+    {
+      "id": "cabinet",
+      "footprint_mm": [
+        [
+          2500,
+          300
+        ],
+        [
+          3450,
+          300
+        ],
+        [
+          3450,
+          800
+        ],
+        [
+          2500,
+          800
+        ]
+      ],
+      "base_mm": 0,
+      "height_mm": 1800
+    }
+  ],
+  "shell_slab": {
+    "id": "slab",
+    "base_mm": -150,
+    "top_mm": 0
+  },
+  "door_map": {
+    "entry": {
+      "wall_id": "south",
+      "sill_mm": 0,
+      "head_mm": 2100
+    },
+    "inner-door": {
+      "wall_id": "partition",
+      "sill_mm": 0,
+      "head_mm": 2100
+    }
+  }
+}

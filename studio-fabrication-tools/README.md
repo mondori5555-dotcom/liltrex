@@ -1,19 +1,21 @@
 # Studio Fabrication Tools
 
-Seven local, file-based tools and Codex skills for architectural-model preparation. No account, network connection or API key is needed at runtime. Full project files are deliberately not included.
+Twelve local, file-based tools and Codex skills for architectural-model preparation. No account, network connection or API key is needed at runtime. Full project files are deliberately not included.
 
 | Skill | What it does | Output |
 |---|---|---|
 | [Model Scale](skills/model-scale/SKILL.md) | Rhino, Blender, SketchUp: apply a shared-origin ratio such as 1:300. Scale a static 1:100 model to 1:300 by using a 1/3 factor. | A separate model file |
 | [DXF Review](skills/dxf-review/SKILL.md) | Detect coincident line pairs, hatch bleed into declared door clearance boxes, and rectangular core guide mismatches. | JSON findings with DXF handles |
 | [STL Plate Pack](skills/stl-plate-pack/SKILL.md) | Try multiple sort orders, placement scores and Z rotations. Prioritize more pieces, then compact placement, keeping scale and the original bottom orientation. | One generic multi-object 3MF and a JSON fit report |
-
 | [Panel PDF Preflight](skills/panel-pdf-preflight/SKILL.md) | Compare effective page dimensions, orientation, page count, file size and visual ink near sheet edges to the submission brief. | Read-only JSON review flags |
 | [STL Mesh Preflight](skills/stl-mesh-preflight/SKILL.md) | Check seams, shell connectivity, inconsistent normals, height and down-facing candidates before slicing. | Read-only JSON with sample face locations |
-
 | [Reference to Print](skills/reference-to-print/SKILL.md) | Translate a visual shape into a usable object and carry it through measurements, parametric CAD, assembly checks and export. | Editable CAD, STL and a generic 3MF layout |
-
 | [FDM Print Optimizer](skills/fdm-print-optimizer/SKILL.md) | Closed-mesh and orientation screening, padded silhouette plate packing, mixed H2S/A1 allocation, Bambu Studio CLI slicing and metadata auditing. | Generic 3MF candidates, plate manifest, independently audited slicer metrics |
+| [Floor-plan Typology Analyzer](skills/floorplan-typology-analyzer/SKILL.md) | Quantify labelled space areas, adjacency, door connectivity, shell coverage and overlap from declared vector geometry. | JSON metrics in model units and SI |
+| [CAD Drawing Diff](skills/cad-drawing-diff/SKILL.md) | Compare DXF revisions with explicit units, checked rigid registration and tolerance-aware entity matching. | JSON changes and SVG overlay |
+| [Typical Floor Assembler](skills/typical-floor-assembler/SKILL.md) | Place verified unit templates using rigid transforms; audit corridor entries, containment and overlap. | Audit JSON, semantic JSON, DXF and SVG |
+| [Plan to Axonometric](skills/plan-to-axonometric/SKILL.md) | Project explicit walls, openings, slabs and furniture through a defined cut plane; hide obscured line intervals. | Editable 2D projected DXF and scaled SVG |
+| [City Axonometric Generator](skills/city-axonometric-generator/SKILL.md) | Extrude documented footprint polygons and known heights in a shared local metric frame. | Hidden-line vector DXF, scaled SVG and report |
 
 ## Quick start
 
@@ -31,7 +33,7 @@ For Blender:
 ```sh
 blender -b original.blend -t 2 --python-exit-code 2 -P skills/model-scale/scripts/blender_scale.py -- scaled.blend 1:300
 ```
-See each skill for Rhino's Python editor and SketchUp's Ruby-console instructions. Native Rhino and SketchUp host behavior has not been tested. Work on a separate copy. For Codex, put the seven folders in your project's skill directory (for example `.agents/skills/`), retaining each folder’s `scripts/` and `SKILL.md`.
+See each skill for Rhino's Python editor and SketchUp's Ruby-console instructions. Native Rhino and SketchUp host behavior has not been tested. Work on a separate copy. For Codex, put the skill folders in your project's skill directory (for example `.agents/skills/`), retaining each folder’s `scripts/` and `SKILL.md`.
 
 The DXF tool leaves source files untouched. Use a project clearance/core reference; core guides are closed, unrotated rectangles, not arbitrary wall outlines. It doesn't explode blocks or verify curved hatch loops; read the coverage notes and inspect flagged cases. If found, conditions such as unsupported hatch boundaries or unplaced parts give exit status 1 (errors in invocation give status 2).
 
@@ -63,3 +65,17 @@ python skills/fdm-print-optimizer/scripts/optimize_stl.py manifest.json --beds h
 ```
 
 The [FDM optimizer skill](skills/fdm-print-optimizer/SKILL.md) includes [manifest and CLI examples](skills/fdm-print-optimizer/references/slicing.md), [support and material settings](skills/fdm-print-optimizer/references/settings.md), and [engineering verification guidance](skills/fdm-print-optimizer/references/engineering.md). Use Bambu Studio and full verified presets for actual slicing; this tool never sends a print to hardware. Geometric packing success or sliced metadata does not certify strength, fit, support removal or safe operation. Review preview and assembled parts before release.
+
+## Architectural CAD geometry suite
+
+Five interoperable, source-preserving tools for explicit architectural geometry. They do not infer undocumented geometry or automatic registration from arbitrary scans. The [synthetic, reproducible demo](examples/cad-suite/README.md) runs every tool, asserts known numeric results, catches an intentionally overlapping placement and moved door jamb, rejects a missing height, and reopens the exported DXF files with ezdxf.
+
+```sh
+python -m pip install "ezdxf>=1.4,<2" "shapely>=2,<3"
+python examples/cad-suite/run_demo.py --out generated-cad-demo
+```
+
+![Synthetic CAD geometry suite preview](examples/cad-suite/preview.png)
+
+The examples use generated data only. The vector outputs are editable design/review drawings, not surveyed construction documents or certified building-code checks.
+

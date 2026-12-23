@@ -1,0 +1,17 @@
+{
+  "title": "Synthetic urban block / massing",
+  "units": "m",
+  "coordinate_system": "local_metric",
+  "source_crs": "synthetic local metric grid",
+  "origin_m": [400000, 600000],
+  "origin_elevation_m": 10,
+  "scale_denominator": 500,
+  "view": {"azimuth_deg": 35, "elevation_deg": 35.264},
+  "show_floor_lines": true,
+  "show_labels": true,
+  "buildings": [
+    {"id":"A","label":"A / 4 m","source":"Synthetic footprint A","height_source":"Synthetic stated height","footprint_m":[[400000,600000],[400010,600000],[400010,600010],[400000,600010]],"base_elevation_m":10,"height_m":4},
+    {"id":"B","label":"B / 12 m","source":"Synthetic footprint B","height_source":"Synthetic uniform levels","footprint_m":[[400010,600000],[400020,600000],[400020,600010],[400010,600010]],"base_elevation_m":10,"floor_count":4,"floor_height_m":3},
+    {"id":"C","label":"C / L shape","source":"Synthetic concave footprint C","height_source":"Synthetic stated height","footprint_m":[[400007,600014],[400022,600014],[400022,600023],[400016,600023],[400016,600019],[400007,600019]],"base_elevation_m":11,"height_m":7,"floor_heights_m":[3,4]}
+  ]
+}
